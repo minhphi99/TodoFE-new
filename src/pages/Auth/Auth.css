@@ -1,0 +1,31 @@
+.login-container,
+.signup-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h2,
+.signup-container h2 {
+  color: #213547; /* Primary text color for consistency */
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-form-button,
+.signup-form-button {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1em;
+  background-color: #007bff; /* Accent color for buttons */
+  color: #ffffff; /* White text on buttons */
+  border: none;
+}
+
+.login-form-button:hover,
+.signup-form-button:hover {
+  background-color: #0056b3; /* Darker accent on hover */
+}

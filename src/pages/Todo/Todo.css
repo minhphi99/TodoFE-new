@@ -1,0 +1,142 @@
+.todo-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.todo-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex-grow: 1;
+  padding: 12px;
+  border: 1px solid #D1D5DB; /* Light gray border */
+  border-radius: 4px;
+  font-size: 1em;
+  background-color: #F9FAFB; /* Lightest gray background */
+}
+
+.todo-button {
+  padding: 12px 25px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 1em;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #D1D5DB; /* Light gray border */
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-title {
+  text-decoration: none;
+  color: #213547;
+  font-size: 1.1em;
+}
+
+.todo-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Profile Page Styles */
+.profile-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.profile-container h2 {
+  color: #213547; /* Primary text color for consistency */
+  margin-bottom: 30px;
+}
+
+.profile-picture-section {
+  margin-bottom: 30px;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f0f8ff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-details {
+  margin-bottom: 30px;
+  text-align: left;
+  padding: 0 20px;
+}
+
+.profile-details p {
+  font-size: 1.1em;
+  color: #64748B; /* Secondary text color */
+  margin-bottom: 10px;
+}
+
+.profile-details strong {
+  color: #213547; /* Primary text color for consistency */
+  display: inline-block;
+  width: 100px; /* Align labels */
+}
+.profile-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+  text-decoration: none; /* For Link component */
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
